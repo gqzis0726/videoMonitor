@@ -1,0 +1,25 @@
+{
+  "name": "web",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "element-plus": "^2.9.6",
+    "vue-router": "^4.5.0",
+    "vue": "^3.5.25"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.70",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "@vue/tsconfig": "^0.8.1",
+    "typescript": "~5.9.3",
+    "vite": "^5.4.14",
+    "vue-tsc": "^3.1.5"
+  }
+}
